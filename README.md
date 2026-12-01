@@ -12,6 +12,8 @@ Current:
 
 - [Gramku Privacy Policy](https://uponup.github.io/app-legal/apps/gramku/privacy.html)
 - [Pipe Offset Privacy Policy](https://uponup.github.io/app-legal/apps/pipe-offset/privacy.html)
+- [跑准 Privacy Policy](https://uponup.github.io/app-legal/apps/paozhun/privacy.html)
+- [认账 Privacy Policy](https://uponup.github.io/app-legal/apps/renzhang/privacy.html)
 
 ## Deploy
 
